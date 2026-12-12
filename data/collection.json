@@ -42,8 +42,8 @@
   "news": [
     {
       "date": "2026-12-12",
-      "en": "Added three videos, for a total of 37: an ARM assembly demo, a Blender space elevator, and an interactive four-season island. Found via [DDJCXX's roundup](https://x.com/DDJCXX/status/2131667354585350494).",
-      "zh": "从[硅基废话的作品串](https://x.com/DDJCXX/status/2131667354585350494)追到原作者，新增 ARM 汇编动效、Blender 太空电梯和可交互的四季小岛。合集共 37 条。"
+      "en": "Added five videos, for a total of 39. Three came from [DDJCXX's roundup](https://x.com/DDJCXX/status/2131667354585350494): an ARM assembly demo, a Blender space elevator, and an interactive four-season island. The other two are an interactive night city inspired by Coco and a rotating voxel cat.",
+      "zh": "新增 5 条视频，合集共 39 条。从[硅基废话的作品串](https://x.com/DDJCXX/status/2131667354585350494)追到汇编动效、太空电梯和四季小岛的原帖，也补收了《寻梦环游记》灵感的交互夜景和体素猫动效。"
     },
     {
       "date": "2026-12-12",
@@ -747,6 +747,43 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131590027503436112-video.mp4",
       "durationSeconds": 38,
       "note": "Playable version: https://guizang-isle.op7418.chatgpt.site"
+    },
+    {
+      "id": "jessie19-0509-354033",
+      "title": "An interactive night city inspired by Coco",
+      "titleZh": "《寻梦环游记》灵感的交互夜景",
+      "category": "three-d",
+      "author": {
+        "name": "Refil!3am",
+        "handle": "Jessie19_0509",
+        "url": "https://x.com/Jessie19_0509"
+      },
+      "sourceUrl": "https://x.com/Jessie19_0509/status/2131603250017354033",
+      "publishedAt": "2026-12-12T04:13:12Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131603250017354033-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131603250017354033-video.mp4",
+      "durationSeconds": 40,
+      "note": "The creator says the web scene took 17 minutes to build and lets viewers adjust wind, petal density, and glow, and switch camera views."
+    },
+    {
+      "id": "3dvr3-642148",
+      "title": "A rotating cat assembled from voxels",
+      "titleZh": "旋转的体素猫动效",
+      "category": "motion",
+      "author": {
+        "name": "ミスターVR / Mr.VR🕶",
+        "handle": "3DVR3",
+        "url": "https://x.com/3DVR3"
+      },
+      "sourceUrl": "https://x.com/3DVR3/status/2131646734388642148",
+      "publishedAt": "2026-12-12T07:06:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131646734388642148-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131646734388642148-video.mp4",
+      "durationSeconds": 10.2
     }
   ]
 }
