@@ -42,6 +42,11 @@
   "news": [
     {
       "date": "2026-12-12",
+      "en": "Added [Guizang’s SVG explainer on bat echolocation](prompts/op7418-505865.md), bringing the collection to 46 videos. The [source index](MORE-EXAMPLES.md) now links to the 1984 ad remake and a playable spinning-top game.",
+      "zh": "新增[歸藏的蝙蝠回声定位 SVG 科普动画](prompts/op7418-505865.md)，合集共 46 条视频。[原帖索引](MORE-EXAMPLES.md)加入苹果《1984》广告的复刻原作和联机陀螺游戏的试玩入口。"
+    },
+    {
+      "date": "2026-12-12",
       "en": "Added 6 videos, bringing the collection to 45. Try the [BMW M4 prompt](prompts/xueyu1125-169903.md), explore [Quanzhou in Blender](prompts/ebzzhu66666-850521.md), or see [Chris’s WALL·E breakdown](https://x.com/ChrisGPT/status/2131645663578653095) in [8 more source links](MORE-EXAMPLES.md).",
       "zh": "新增 6 条视频，共 45 条。可直接看[宝马 M4 提示词](prompts/xueyu1125-169903.md)和[泉州古城的 Blender 重建](prompts/ebzzhu66666-850521.md)。另整理了 [8 条原帖](MORE-EXAMPLES.md)，包括 [Chris 的《WALL·E》制作说明](https://x.com/ChrisGPT/status/2131645663578653095)。"
     },
@@ -903,6 +908,25 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131498159230669288-video.mp4",
       "durationSeconds": 40.92,
       "note": "The creator says the overnight run built both the sunlit village and the quest interface. Watch for the compass, quest log and item bar."
+    },
+    {
+      "id": "op7418-505865",
+      "title": "How a bat finds a moth: an SVG explainer",
+      "titleZh": "蝙蝠如何找到飞蛾：SVG 回声定位科普",
+      "category": "motion",
+      "author": {
+        "name": "歸藏(guizang.ai)",
+        "handle": "op7418",
+        "url": "https://x.com/op7418"
+      },
+      "sourceUrl": "https://x.com/op7418/status/2131667425284505865",
+      "publishedAt": "2026-12-12T08:28:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131667425284505865-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131667425284505865-video.mp4",
+      "durationSeconds": 46.03,
+      "note": "The animation uses the time it takes an echo to return to explain how a bat estimates the distance to a moth. The creator says GPT-6.3 Astra drew the visuals in SVG."
     }
   ]
 }

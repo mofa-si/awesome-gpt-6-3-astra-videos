@@ -6,6 +6,8 @@ These links take you to the original posts. The gallery does not host these clip
 
 | Example | Original source |
 | --- | --- |
+| Apple’s *1984* ad reimagined with GPT-6.3 Astra Max. Derek Nee reports seeing the result after 20 minutes. | [Derek Nee](https://x.com/DerekNee/status/2131590661862478314) |
+| Spin Arena, a 3D spinning-top browser game. The creator used Astra to update a prototype and says it supports matches for up to eight players. | [@leon7hao](https://x.com/leon7hao/status/2131724766369522096) · [Open the game](https://spin.mylody.app/) |
 | WALL·E in Blender. Chris describes 84 tread links, 24 moving iris blades, gravel scans and real rust textures. The creator reports spending $30 on the 4K render using ten RTX PRO 6000s. | [Chris](https://x.com/ChrisGPT/status/2131645663578653095) |
 | A synchronized comparison of the original clip, a GPT-6 Astra Blender render and a GPT-6.3 Astra C++ render. Compare the framing and timing of the gestures. | [lencx’s comparison](https://x.com/lencx_/status/2131550432686383358) · [Peter Gostev’s C++ version](https://x.com/petergostev/status/2131487507871322476) |
 | An SVG illustration study with blinking, moving hair and drifting dust. The reference is in the upper right. | [@leo114119](https://x.com/leo114119/status/2131652776677589242) |
@@ -23,6 +25,8 @@ These links take you to the original posts. The gallery does not host these clip
 
 | 案例 | 原帖 |
 | --- | --- |
+| 用 GPT-6.3 Astra Max 复刻苹果《1984》广告。Derek Nee 称从提出要求到看到成片用了 20 分钟。 | [Derek Nee](https://x.com/DerekNee/status/2131590661862478314) |
+| 三维浏览器陀螺游戏 Spin Arena。作者用 Astra 继续开发已有原型，称最多支持 8 人混战。 | [@leon7hao](https://x.com/leon7hao/status/2131724766369522096) · [打开游戏](https://spin.mylody.app/) |
 | Blender 版《WALL·E》。Chris 做了 84 节履带和 24 片活动光圈叶片，还用了砂砾扫描素材和真实锈迹贴图。作者称用 10 张 RTX PRO 6000 渲染 4K，花了 30 美元。 | [Chris](https://x.com/ChrisGPT/status/2131645663578653095) |
 | 原片、GPT-6 Astra 的 Blender 版和 GPT-6.3 Astra 的 C++ 版同步播放，可以直接对照手势节奏和镜头构图。 | [lencx 的三屏对照](https://x.com/lencx_/status/2131550432686383358) · [Peter Gostev 的 C++ 原作](https://x.com/petergostev/status/2131487507871322476) |
 | SVG 插画动效。右上角保留参考图，可对照眨眼、发丝和浮尘的变化。 | [@leo114119](https://x.com/leo114119/status/2131652776677589242) |
