@@ -27,7 +27,8 @@
     "landingUrl": "https://drama.so/",
     "landingUrlZh": "https://drama.so/zh",
     "cta": "Turn your script into an AI short drama on DramaSo",
-    "ctaZh": "在 DramaSo 把剧本拍成 AI 短剧"
+    "ctaZh": "在 DramaSo 把剧本拍成 AI 短剧",
+    "pagesUrl": "https://drama.so/prompts/gpt-6-3-astra"
   },
   "sponsor": {
     "name": "DramaSo",
@@ -39,6 +40,11 @@
     "taglineZh": "把剧本带到 DramaSo，生成分镜、试听台词，再导出竖屏短剧。"
   },
   "news": [
+    {
+      "date": "2026-12-12",
+      "en": "Added 12 videos, for a total of 34, and two creator-published prompts. See the [additional source links](MORE-EXAMPLES.md) and [Japanese baseball commentary demo](VIDEO-UNDERSTANDING.md).",
+      "zh": "新增 12 条视频，共 34 条，并补上 2 条作者公开的提示词。另见[更多原帖](MORE-EXAMPLES.md)和[日语棒球解说案例](VIDEO-UNDERSTANDING.md)。"
+    },
     {
       "date": "2026-12-12",
       "en": "First release. See the separate [audio and video understanding examples](VIDEO-UNDERSTANDING.md) for what Astra observes in existing media.",
@@ -461,6 +467,224 @@
       "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492031495340195-preview.webp",
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492031495340195-video.mp4",
       "durationSeconds": 13.5
+    },
+    {
+      "id": "dkundel-684464",
+      "title": "Driving through a forest at sunset from the driver's seat",
+      "titleZh": "从驾驶座看日落时的林间公路",
+      "category": "film",
+      "author": {
+        "name": "dominik kundel",
+        "handle": "dkundel",
+        "url": "https://x.com/dkundel"
+      },
+      "sourceUrl": "https://x.com/dkundel/status/2131537806073684464",
+      "publishedAt": "2026-12-11T23:53:09Z",
+      "prompt": "Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+      "promptSourceUrl": "https://x.com/dkundel/status/2131537806073684464",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131537806073684464-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131537806073684464-video.mp4",
+      "durationSeconds": 40,
+      "note": "The creator gave Persistent mode a six-hour budget and says the renderer was built from scratch."
+    },
+    {
+      "id": "davis7-238498",
+      "title": "Gameplay from a three-player dungeon prototype",
+      "titleZh": "三人合作地牢原型实录",
+      "category": "three-d",
+      "author": {
+        "name": "Ben Davis",
+        "handle": "davis7",
+        "url": "https://x.com/davis7"
+      },
+      "sourceUrl": "https://x.com/davis7/status/2131482133311238498",
+      "publishedAt": "2026-12-11T20:11:56Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131482133311238498-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131482133311238498-video.mp4",
+      "durationSeconds": 30,
+      "note": "From the original creator’s GPT-6.3 Astra thread: https://x.com/davis7/status/2131482130106773628"
+    },
+    {
+      "id": "shenfanlaogou-255880",
+      "title": "An animated comedy about a two-second subtitle delay",
+      "titleZh": "字幕慢两秒的动画短剧",
+      "category": "motion",
+      "author": {
+        "name": "神烦老狗",
+        "handle": "shenfanlaogou",
+        "url": "https://x.com/shenfanlaogou"
+      },
+      "sourceUrl": "https://x.com/shenfanlaogou/status/2131487792161255880",
+      "publishedAt": "2026-12-11T20:34:25Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131487792161255880-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131487792161255880-video.mp4",
+      "durationSeconds": 47.8
+    },
+    {
+      "id": "mind2one-932760",
+      "title": "A walk through a village built in a single HTML file",
+      "titleZh": "一份 HTML 里的暮溪镇",
+      "category": "three-d",
+      "author": {
+        "name": "子宇",
+        "handle": "mind2one",
+        "url": "https://x.com/mind2one"
+      },
+      "sourceUrl": "https://x.com/mind2one/status/2131581153517932760",
+      "publishedAt": "2026-12-12T02:45:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131581153517932760-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131581153517932760-video.mp4",
+      "durationSeconds": 18
+    },
+    {
+      "id": "leppppp1-524393",
+      "title": "A backlit whale breach rendered with Metal",
+      "titleZh": "用 Metal 渲染《鲸跃·逆光》",
+      "category": "film",
+      "author": {
+        "name": "渣渣的赛博宇宙",
+        "handle": "leppppp1",
+        "url": "https://x.com/leppppp1"
+      },
+      "sourceUrl": "https://x.com/leppppp1/status/2131586148900524393",
+      "publishedAt": "2026-12-12T03:05:15Z",
+      "prompt": "任务目标：\n请完全不借助 Blender、Cinema 4D、任何外部 3D 模型、外部贴图或外部视频/音频素材，用纯代码从零建模并渲染一条电影级实感 CG 短片《鲸跃·逆光》（座头鲸逆光跃出海面慢动作破水与回落），并同步合成立体声音效，最终导出可直接播放的 MP4。\n\n工具链要求：\n- 本机支持 Apple Metal GPU 硬件渲染，请用 Objective-C++（clang++ -O3 -std=c++17 -framework Metal -framework Foundation -framework CoreGraphics）通过 MTLDevice newLibraryWithSource: 在运行时直接编译 MSL 着色器并调用 GPU 渲染；\n- 用 Python（numpy / scipy）合成立体声音效，最后调用本机 FFmpeg 压制成品。\n\n电影镜头、美学与物理要求（对标院线海洋纪录片逆光摄影质感）：\n1. 成片规格：1920×1080（16:9，无黑边）、24 fps、13.5 秒（324 帧），H.264（yuv420p）＋ AAC 48kHz 立体声。\n2. 镜头与时间曲线：\n   - 0.0s–2.5s：低机位贴近波涛汹涌的暗青色海面平推进镜，灰暖多云天际线＋右上方柔和金白逆光太阳，浪峰下隐约浮现巨型座头鲸游动黑影；\n   - 2.5s–8.2s：座头鲸猛然破水跃起，机位低角仰拍保持海平线水平；在跃升最高点附近切入约 18% 极慢动作，侧逆光打亮湿润鲸背、白色腹褶沟槽、带结节与藤壶肌理的超长胸鳍和漫天甩出的透明水珠水雾；\n   - 8.2s–11.5s：恢复自然重力速度翻转重砸回海面，冲起巨大白色雾柱与扩散泡沫浪花；\n   - 11.5s–13.5s：水雾缓缓散开，深青海浪余波收尾。成片纯净无水印字幕。\n3. 底层建模、渲染与音效：\n   - 座头鲸参数化网格建模（C++）：真实解剖比例、脊柱弯曲滚转与胸鳍动态骨骼动画；\n   - 海面与水花物理：多层频谱海浪＋浪尖白沫＋菲涅尔反射透射；破水与落水触发 3D 粒子水花与雾气；\n   - Apple Metal PBR＋HDR 逆光着色：湿润皮肤高光、边缘轮廓光、大气散射、ACES Filmic 色调映射，彻底杜绝塑料卡通感；\n   - 立体声物理音效：按精确时间轴合成海浪底噪、水下低频、破水炸裂、慢动作低通失重感与砸水重击，音画毫秒对齐。\n4. 必须先做样帧视觉自检再全量渲染：\n   - 写完渲染器后，先渲染 4 张关键时刻样帧（0.5s 海面、3.8s 破水、6.0s 慢动作最高点、10.2s 砸水巨浪），亲自查看确认比例、材质、水花、逆光和穿模无瑕疵后再批量渲染全部 324 帧并压制 MP4。",
+      "promptSourceUrl": "https://x.com/leppppp1/status/2131586461690728845",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131586148900524393-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131586148900524393-video.mp4",
+      "durationSeconds": 13.5
+    },
+    {
+      "id": "oragnes-054247",
+      "title": "The Lantern Festival in Tang-era Chang'an rebuilt in Blender",
+      "titleZh": "用 Blender 重建唐长安上元夜",
+      "category": "three-d",
+      "author": {
+        "name": "比特币橙子 | AI & Crypto",
+        "handle": "oragnes",
+        "url": "https://x.com/oragnes"
+      },
+      "sourceUrl": "https://x.com/oragnes/status/2131587501467054247",
+      "publishedAt": "2026-12-12T03:10:37Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587501467054247-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587501467054247-video.mp4",
+      "durationSeconds": 28
+    },
+    {
+      "id": "ashthepeasant-547506",
+      "title": "Pixtown, a pixel city simulation in a mobile browser",
+      "titleZh": "手机浏览器里的 Pixtown 像素城市模拟",
+      "category": "three-d",
+      "author": {
+        "name": "Asfar Sadewa",
+        "handle": "ashthepeasant",
+        "url": "https://x.com/ashthepeasant"
+      },
+      "sourceUrl": "https://x.com/ashthepeasant/status/2131587217126547506",
+      "publishedAt": "2026-12-12T03:09:30Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587217126547506-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587217126547506-video.mp4",
+      "durationSeconds": 30
+    },
+    {
+      "id": "notjazii-460956",
+      "title": "A space station fly-through built with Three.js",
+      "titleZh": "用 Three.js 做太空站漫游",
+      "category": "three-d",
+      "author": {
+        "name": "J A Z I I",
+        "handle": "notjazii",
+        "url": "https://x.com/notjazii"
+      },
+      "sourceUrl": "https://x.com/notjazii/status/2131508389771460956",
+      "publishedAt": "2026-12-11T21:56:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131508389771460956-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131508389771460956-video.mp4",
+      "durationSeconds": 90
+    },
+    {
+      "id": "pepper12189-583221",
+      "title": "An 18-second game cinematic with a Python score",
+      "titleZh": "用 Python 配乐的 18 秒游戏短片",
+      "category": "film",
+      "author": {
+        "name": "Pepper",
+        "handle": "Pepper12189",
+        "url": "https://x.com/Pepper12189"
+      },
+      "sourceUrl": "https://x.com/Pepper12189/status/2131587693381583221",
+      "publishedAt": "2026-12-12T03:11:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587693381583221-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131587693381583221-video.mp4",
+      "durationSeconds": 18
+    },
+    {
+      "id": "alin-zone-419696",
+      "title": "A sunlit train carriage in Blender",
+      "titleZh": "阳光穿过车窗的 Blender 短片",
+      "category": "film",
+      "author": {
+        "name": "阿蔺A-Lin",
+        "handle": "alin_zone",
+        "url": "https://x.com/alin_zone"
+      },
+      "sourceUrl": "https://x.com/alin_zone/status/2131582405899419696",
+      "publishedAt": "2026-12-12T02:50:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131582405899419696-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131582405899419696-video.mp4",
+      "durationSeconds": 60
+    },
+    {
+      "id": "itsmeajaykv-456556",
+      "title": "A stylized lakeside cabin in Three.js",
+      "titleZh": "用 Three.js 做湖畔木屋",
+      "category": "three-d",
+      "author": {
+        "name": "AJ",
+        "handle": "ItsmeAjayKV",
+        "url": "https://x.com/ItsmeAjayKV"
+      },
+      "sourceUrl": "https://x.com/ItsmeAjayKV/status/2131581467738456556",
+      "publishedAt": "2026-12-12T02:46:39Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131581467738456556-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131581467738456556-video.mp4",
+      "durationSeconds": 38.47
+    },
+    {
+      "id": "studio-yebisu-597259",
+      "title": "A C++-rendered short with glass wind chimes",
+      "titleZh": "用 C++ 渲染玻璃风铃短片",
+      "category": "film",
+      "author": {
+        "name": "StudioYebisu",
+        "handle": "studio_yebisu",
+        "url": "https://x.com/studio_yebisu"
+      },
+      "sourceUrl": "https://x.com/studio_yebisu/status/2131579293029597259",
+      "publishedAt": "2026-12-12T02:38:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131579293029597259-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131579293029597259-video.mp4",
+      "durationSeconds": 60
     }
   ]
 }
