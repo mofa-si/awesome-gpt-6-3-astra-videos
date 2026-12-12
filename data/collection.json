@@ -42,6 +42,11 @@
   "news": [
     {
       "date": "2026-12-12",
+      "en": "Added three videos, for a total of 37: an ARM assembly demo, a Blender space elevator, and an interactive four-season island. Found via [DDJCXX's roundup](https://x.com/DDJCXX/status/2131667354585350494).",
+      "zh": "从[硅基废话的作品串](https://x.com/DDJCXX/status/2131667354585350494)追到原作者，新增 ARM 汇编动效、Blender 太空电梯和可交互的四季小岛。合集共 37 条。"
+    },
+    {
+      "date": "2026-12-12",
       "en": "Added 12 videos, for a total of 34, and two creator-published prompts. See the [additional source links](MORE-EXAMPLES.md) and [Japanese baseball commentary demo](VIDEO-UNDERSTANDING.md).",
       "zh": "新增 12 条视频，共 34 条，并补上 2 条作者公开的提示词。另见[更多原帖](MORE-EXAMPLES.md)和[日语棒球解说案例](VIDEO-UNDERSTANDING.md)。"
     },
@@ -685,6 +690,63 @@
       "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131579293029597259-preview.webp",
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131579293029597259-video.mp4",
       "durationSeconds": 60
+    },
+    {
+      "id": "0x00b1-369600",
+      "title": "A 64 KiB ARM assembly demo for Apple M5",
+      "titleZh": "在 Apple M5 上运行的 64 KiB ARM 汇编动效",
+      "category": "motion",
+      "author": {
+        "name": "Allen Goodman",
+        "handle": "0x00B1",
+        "url": "https://x.com/0x00B1"
+      },
+      "sourceUrl": "https://x.com/0x00B1/status/2131492760255369600",
+      "publishedAt": "2026-12-11T20:54:09Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492760255369600-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492760255369600-video.mp4",
+      "durationSeconds": 38.4,
+      "note": "The creator describes the demo program as 64 KiB and written entirely in ARM assembly for an Apple M5."
+    },
+    {
+      "id": "khazix0918-662964",
+      "title": "A space elevator sequence made in Blender",
+      "titleZh": "Blender 太空电梯短片",
+      "category": "film",
+      "author": {
+        "name": "数字生命卡兹克",
+        "handle": "Khazix0918",
+        "url": "https://x.com/Khazix0918"
+      },
+      "sourceUrl": "https://x.com/Khazix0918/status/2131536108823662964",
+      "publishedAt": "2026-12-11T23:46:25Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131536108823662964-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131536108823662964-video.mp4",
+      "durationSeconds": 60,
+      "note": "The creator cites the space elevator sequence from The Wandering Earth 2 as the reference."
+    },
+    {
+      "id": "op7418-436112",
+      "title": "An interactive Chinese-style island through four seasons",
+      "titleZh": "可交互的中式四季小岛",
+      "category": "three-d",
+      "author": {
+        "name": "歸藏(guizang.ai)",
+        "handle": "op7418",
+        "url": "https://x.com/op7418"
+      },
+      "sourceUrl": "https://x.com/op7418/status/2131590027503436112",
+      "publishedAt": "2026-12-12T03:20:40Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131590027503436112-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131590027503436112-video.mp4",
+      "durationSeconds": 38,
+      "note": "Playable version: https://guizang-isle.op7418.chatgpt.site"
     }
   ]
 }
