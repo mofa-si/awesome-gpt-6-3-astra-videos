@@ -42,6 +42,11 @@
   "news": [
     {
       "date": "2026-12-12",
+      "en": "Added 6 videos, bringing the collection to 45. Try the [BMW M4 prompt](prompts/xueyu1125-169903.md), explore [Quanzhou in Blender](prompts/ebzzhu66666-850521.md), or see [Chris’s WALL·E breakdown](https://x.com/ChrisGPT/status/2131645663578653095) in [8 more source links](MORE-EXAMPLES.md).",
+      "zh": "新增 6 条视频，共 45 条。可直接看[宝马 M4 提示词](prompts/xueyu1125-169903.md)和[泉州古城的 Blender 重建](prompts/ebzzhu66666-850521.md)。另整理了 [8 条原帖](MORE-EXAMPLES.md)，包括 [Chris 的《WALL·E》制作说明](https://x.com/ChrisGPT/status/2131645663578653095)。"
+    },
+    {
+      "date": "2026-12-12",
       "en": "Added five videos, for a total of 39. Three came from [DDJCXX's roundup](https://x.com/DDJCXX/status/2131667354585350494): an ARM assembly demo, a Blender space elevator, and an interactive four-season island. The other two are an interactive night city inspired by Coco and a rotating voxel cat.",
       "zh": "新增 5 条视频，合集共 39 条。从[硅基废话的作品串](https://x.com/DDJCXX/status/2131667354585350494)追到汇编动效、太空电梯和四季小岛的原帖，也补收了《寻梦环游记》灵感的交互夜景和体素猫动效。"
     },
@@ -784,6 +789,120 @@
       "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131646734388642148-preview.webp",
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131646734388642148-video.mp4",
       "durationSeconds": 10.2
+    },
+    {
+      "id": "xiangning0-831213",
+      "title": "Flying through the floating peaks of the Classic of Mountains and Seas",
+      "titleZh": "飞越《山海经》里的悬空山峦",
+      "category": "film",
+      "author": {
+        "name": "相宁",
+        "handle": "xiangning0",
+        "url": "https://x.com/xiangning0"
+      },
+      "sourceUrl": "https://x.com/xiangning0/status/2131577278429831213",
+      "publishedAt": "2026-12-12T02:30:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131577278429831213-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131577278429831213-video.mp4",
+      "durationSeconds": 29.25,
+      "note": "The creator describes this flight through a mythical Chinese landscape as entirely code-generated."
+    },
+    {
+      "id": "ebzzhu66666-850521",
+      "title": "Rebuilding Quanzhou’s old city in Blender",
+      "titleZh": "用 Blender 重建泉州古城",
+      "category": "three-d",
+      "author": {
+        "name": "饿霸猪",
+        "handle": "ebzzhu66666",
+        "url": "https://x.com/ebzzhu66666"
+      },
+      "sourceUrl": "https://x.com/ebzzhu66666/status/2131686868831850521",
+      "publishedAt": "2026-12-12T09:45:29Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131686868831850521-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131686868831850521-video.mp4",
+      "durationSeconds": 30,
+      "note": "The creator reports 3,140 objects and 42 camera positions in the Blender scene. The 30-second edit uses 14 shots. Turning the camera around inside the temple gate reveals the street outside."
+    },
+    {
+      "id": "xueyu1125-169903",
+      "title": "A blue BMW M4 in a Three.js photo studio",
+      "titleZh": "用 Three.js 拍一支蓝色宝马 M4 棚拍短片",
+      "category": "three-d",
+      "author": {
+        "name": "雪瑜",
+        "handle": "xueyu1125",
+        "url": "https://x.com/xueyu1125"
+      },
+      "sourceUrl": "https://x.com/xueyu1125/status/2131707615122169903",
+      "publishedAt": "2026-12-12T11:07:55Z",
+      "prompt": "制作一辆逼真的3D宝马M4级轿跑车模型，包括外观和内饰，并以一个独立的three.js HTML文件的形式呈现，同时还要制作一段宣传片。模型必须看起来像是在摄影棚里拍摄的真车，而不是用纸盒搭建的玩具",
+      "promptSourceUrl": "https://x.com/xueyu1125/status/2131707615122169903",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131707615122169903-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131707615122169903-video.mp4",
+      "durationSeconds": 31.2,
+      "note": "The creator used a GLB model and code for the details, without Blender. To try a different car, replace the model name in the original prompt below."
+    },
+    {
+      "id": "tokengremlin-784256",
+      "title": "Black Rain: a stormy city running in the browser",
+      "titleZh": "《Black Rain》浏览器里的暴雨街区",
+      "category": "three-d",
+      "author": {
+        "name": "Token Gremlin",
+        "handle": "TokenGremlin",
+        "url": "https://x.com/TokenGremlin"
+      },
+      "sourceUrl": "https://x.com/TokenGremlin/status/2131546330287784256",
+      "publishedAt": "2026-12-12T00:27:02Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131546330287784256-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131546330287784256-video.mp4",
+      "durationSeconds": 42.65,
+      "note": "The creator describes 80 Blender meshes and real-time thunder in Three.js. [Play the browser demo](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/) · [Creator’s link](https://x.com/TokenGremlin/status/2131546394578014664)"
+    },
+    {
+      "id": "nanyuan0412-200830",
+      "title": "Bronze, sculpture and celadon in a one-minute museum film",
+      "titleZh": "从青铜到天青瓷的一分钟文物短片",
+      "category": "film",
+      "author": {
+        "name": "南鸢 nuyoah",
+        "handle": "nanyuan0412",
+        "url": "https://x.com/nanyuan0412"
+      },
+      "sourceUrl": "https://x.com/nanyuan0412/status/2131615450048200830",
+      "publishedAt": "2026-12-12T05:01:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131615450048200830-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131615450048200830-video.mp4",
+      "durationSeconds": 60,
+      "note": "The creator used Blender Cycles and FFmpeg, and found that shot selection and music still needed human judgment. The [brief in the creator’s screenshot](https://x.com/nanyuan0412/status/2131577272406852022) is partly collapsed."
+    },
+    {
+      "id": "kuzoxbt-669288",
+      "title": "A hillside village quest in Unreal Engine",
+      "titleZh": "在虚幻引擎的山村里接任务",
+      "category": "three-d",
+      "author": {
+        "name": "Kuzo",
+        "handle": "Kuzoxbt",
+        "url": "https://x.com/Kuzoxbt"
+      },
+      "sourceUrl": "https://x.com/Kuzoxbt/status/2131498159230669288",
+      "publishedAt": "2026-12-11T21:15:37Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131498159230669288-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131498159230669288-video.mp4",
+      "durationSeconds": 40.92,
+      "note": "The creator says the overnight run built both the sunlit village and the quest interface. Watch for the compass, quest log and item bar."
     }
   ]
 }
