@@ -1,0 +1,466 @@
+{
+  "repo": "awesome-gpt-6-3-astra-videos",
+  "project": "drama",
+  "kind": "video",
+  "title": "Awesome GPT-6.3 Astra Videos",
+  "titleZh": "GPT-6.3 Astra 视频作品精选",
+  "description": "A curated collection of GPT-6.3 Astra video projects shared on X, including code-rendered shorts, Blender scenes, motion graphics and educational animations. Each entry credits the creator and links the original post.",
+  "descriptionZh": "收录创作者在 X 上分享的 GPT-6.3 Astra 视频作品，包括代码渲染短片、Blender 场景、动效和知识动画。每条附原作者和原帖，已公开的提示词保留原文。",
+  "model": "GPT-6.3 Astra",
+  "collectedOn": "2026-12-12",
+  "publicationCutoffUtc": "2026-12-11T00:00:00Z",
+  "maxDurationSeconds": 120,
+  "topics": [
+    "gpt-6-3-astra",
+    "openai",
+    "codex",
+    "creative-coding",
+    "blender",
+    "threejs",
+    "ai-video",
+    "video-understanding",
+    "dramaso"
+  ],
+  "site": {
+    "name": "DramaSo",
+    "host": "drama.so",
+    "landingUrl": "https://drama.so/",
+    "landingUrlZh": "https://drama.so/zh",
+    "cta": "Turn your script into an AI short drama on DramaSo",
+    "ctaZh": "在 DramaSo 把剧本拍成 AI 短剧"
+  },
+  "sponsor": {
+    "name": "DramaSo",
+    "host": "drama.so",
+    "url": "https://drama.so/",
+    "urlZh": "https://drama.so/zh",
+    "imageUrl": "https://bibigpt-apps.chatvid.ai/dramaso/home/en/og-image.jpg",
+    "tagline": "Bring your own script to DramaSo to build a storyboard, preview dialogue and export a vertical short.",
+    "taglineZh": "把剧本带到 DramaSo，生成分镜、试听台词，再导出竖屏短剧。"
+  },
+  "news": [
+    {
+      "date": "2026-12-12",
+      "en": "First release. See the separate [audio and video understanding examples](VIDEO-UNDERSTANDING.md) for what Astra observes in existing media.",
+      "zh": "首发。想看 Astra 怎么读原始素材，可浏览[音视频理解案例](VIDEO-UNDERSTANDING.md)。"
+    }
+  ],
+  "mediaHosts": [
+    "bibigpt-apps.chatvid.ai"
+  ],
+  "categories": [
+    {
+      "id": "film",
+      "en": "Short films and animation",
+      "zh": "短片与动画"
+    },
+    {
+      "id": "three-d",
+      "en": "3D scenes and reconstruction",
+      "zh": "三维场景与场景重建"
+    },
+    {
+      "id": "motion",
+      "en": "Motion graphics and explainers",
+      "zh": "动效与讲解"
+    }
+  ],
+  "entries": [
+    {
+      "id": "jiayuan-jy-296081",
+      "title": "A Multica launch video from one line",
+      "titleZh": "一句提示词制作 Multica 宣传片",
+      "category": "motion",
+      "author": {
+        "name": "Jiayuan (JY) Zhang",
+        "handle": "jiayuan_jy",
+        "url": "https://x.com/jiayuan_jy"
+      },
+      "sourceUrl": "https://x.com/jiayuan_jy/status/2131481826615296081",
+      "publishedAt": "2026-12-11T20:10:43Z",
+      "prompt": "帮我做一个 Multica 的宣传视频。",
+      "promptSourceUrl": "https://x.com/jiayuan_jy/status/2131481826615296081",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131481826615296081-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131481826615296081-video.mp4",
+      "durationSeconds": 120
+    },
+    {
+      "id": "dimillian-121921",
+      "title": "Rebuilding London's lost Crystal Palace in Blender",
+      "titleZh": "在 Blender 里重建伦敦水晶宫",
+      "category": "three-d",
+      "author": {
+        "name": "Thomas Ricouard",
+        "handle": "Dimillian",
+        "url": "https://x.com/Dimillian"
+      },
+      "sourceUrl": "https://x.com/Dimillian/status/2131468152685121921",
+      "publishedAt": "2026-12-11T19:16:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131468152685121921-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131468152685121921-video.mp4",
+      "durationSeconds": 60
+    },
+    {
+      "id": "khazix0918-996911",
+      "title": "A 3D world inspired by Along the River During the Qingming Festival",
+      "titleZh": "把《清明上河图》做成三维世界",
+      "category": "three-d",
+      "author": {
+        "name": "数字生命卡兹克",
+        "handle": "Khazix0918",
+        "url": "https://x.com/Khazix0918"
+      },
+      "sourceUrl": "https://x.com/Khazix0918/status/2131535183144996911",
+      "publishedAt": "2026-12-11T23:42:44Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131535183144996911-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131535183144996911-video.mp4",
+      "durationSeconds": 60
+    },
+    {
+      "id": "lanshu-085869",
+      "title": "Zhuangzi's giant fish becomes a bird in a code-rendered short",
+      "titleZh": "用代码渲染《逍遥游》的鲲鹏变身",
+      "category": "film",
+      "author": {
+        "name": "岚叔",
+        "handle": "lanshu",
+        "url": "https://x.com/lanshu"
+      },
+      "sourceUrl": "https://x.com/lanshu/status/2131498828822085869",
+      "publishedAt": "2026-12-11T21:18:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131498828822085869-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131498828822085869-video.mp4",
+      "durationSeconds": 58
+    },
+    {
+      "id": "dimillian-083104",
+      "title": "Strata: a continuous camera move from the scale of quarks",
+      "titleZh": "Strata：从夸克尺度开始的连续运镜",
+      "category": "three-d",
+      "author": {
+        "name": "Thomas Ricouard",
+        "handle": "Dimillian",
+        "url": "https://x.com/Dimillian"
+      },
+      "sourceUrl": "https://x.com/Dimillian/status/2131474675746083104",
+      "publishedAt": "2026-12-11T19:42:18Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131474675746083104-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131474675746083104-video.mp4",
+      "durationSeconds": 66
+    },
+    {
+      "id": "chrisgpt-046484",
+      "title": "Stop-motion-style clay animation in headless Blender",
+      "titleZh": "用无界面 Blender 制作黏土定格动画",
+      "category": "film",
+      "author": {
+        "name": "Chris",
+        "handle": "ChrisGPT",
+        "url": "https://x.com/ChrisGPT"
+      },
+      "sourceUrl": "https://x.com/ChrisGPT/status/2131497771006046484",
+      "publishedAt": "2026-12-11T21:14:04Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131497771006046484-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131497771006046484-video.mp4",
+      "durationSeconds": 10
+    },
+    {
+      "id": "sharifshameem-548483",
+      "title": "Sutro Baths reconstructed from historical plans and photos",
+      "titleZh": "根据旧图纸和照片重建 Sutro Baths",
+      "category": "three-d",
+      "author": {
+        "name": "Sharif Shameem",
+        "handle": "sharifshameem",
+        "url": "https://x.com/sharifshameem"
+      },
+      "sourceUrl": "https://x.com/sharifshameem/status/2131470229683548483",
+      "publishedAt": "2026-12-11T19:24:38Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131470229683548483-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131470229683548483-video.mp4",
+      "durationSeconds": 60
+    },
+    {
+      "id": "argofowl-919803",
+      "title": "An animated slice of toast in a Blender kitchen",
+      "titleZh": "Blender 厨房里的吐司动画",
+      "category": "film",
+      "author": {
+        "name": "🥔🥔🥔",
+        "handle": "argofowl",
+        "url": "https://x.com/argofowl"
+      },
+      "sourceUrl": "https://x.com/argofowl/status/2131518117188919803",
+      "publishedAt": "2026-12-11T22:34:55Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131518117188919803-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131518117188919803-video.mp4",
+      "durationSeconds": 6.4
+    },
+    {
+      "id": "gabrielchua-029437",
+      "title": "Say hello to the world: a butterfly's journey",
+      "titleZh": "蝴蝶之旅：向世界打个招呼",
+      "category": "film",
+      "author": {
+        "name": "Gabriel Chua",
+        "handle": "gabrielchua",
+        "url": "https://x.com/gabrielchua"
+      },
+      "sourceUrl": "https://x.com/gabrielchua/status/2131510090822029437",
+      "publishedAt": "2026-12-11T22:03:01Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131510090822029437-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131510090822029437-video.mp4",
+      "durationSeconds": 64
+    },
+    {
+      "id": "tokengremlin-335892",
+      "title": "A lantern-lit rowboat in a storm",
+      "titleZh": "风暴中亮着灯的小船",
+      "category": "film",
+      "author": {
+        "name": "Token Gremlin",
+        "handle": "TokenGremlin",
+        "url": "https://x.com/TokenGremlin"
+      },
+      "sourceUrl": "https://x.com/TokenGremlin/status/2131479284850335892",
+      "publishedAt": "2026-12-11T20:00:37Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131479284850335892-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131479284850335892-video.mp4",
+      "durationSeconds": 24
+    },
+    {
+      "id": "pankajkumar-dev-845470",
+      "title": "Escaping the Sketchbook",
+      "titleZh": "逃出速写本",
+      "category": "film",
+      "author": {
+        "name": "Pankaj Kumar",
+        "handle": "pankajkumar_dev",
+        "url": "https://x.com/pankajkumar_dev"
+      },
+      "sourceUrl": "https://x.com/pankajkumar_dev/status/2131491772492845470",
+      "publishedAt": "2026-12-11T20:50:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131491772492845470-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131491772492845470-video.mp4",
+      "durationSeconds": 74
+    },
+    {
+      "id": "camperaigg-584072",
+      "title": "Down through a storm into a whirlpool in Three.js",
+      "titleZh": "用 Three.js 做出风暴中的漩涡",
+      "category": "three-d",
+      "author": {
+        "name": "camper 🦎🎣",
+        "handle": "camperaigg",
+        "url": "https://x.com/camperaigg"
+      },
+      "sourceUrl": "https://x.com/camperaigg/status/2131507834009584072",
+      "publishedAt": "2026-12-11T21:54:03Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131507834009584072-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131507834009584072-video.mp4",
+      "durationSeconds": 36
+    },
+    {
+      "id": "thtbee-051797",
+      "title": "A luminous landscape in Three.js",
+      "titleZh": "Three.js 渲染的发光景观",
+      "category": "three-d",
+      "author": {
+        "name": "Bee",
+        "handle": "thtbee_",
+        "url": "https://x.com/thtbee_"
+      },
+      "sourceUrl": "https://x.com/thtbee_/status/2131487743868051797",
+      "publishedAt": "2026-12-11T20:34:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131487743868051797-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131487743868051797-video.mp4",
+      "durationSeconds": 76.05
+    },
+    {
+      "id": "nayuengin-166902",
+      "title": "A cinematic animation in one HTML file",
+      "titleZh": "只用一个 HTML 文件做电影感动画",
+      "category": "film",
+      "author": {
+        "name": "なゆえんじん",
+        "handle": "nayuengin",
+        "url": "https://x.com/nayuengin"
+      },
+      "sourceUrl": "https://x.com/nayuengin/status/2131482349670166902",
+      "publishedAt": "2026-12-11T20:12:47Z",
+      "prompt": "単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。外部ライブラリ・外部ファイルは使わず、ブラウザで開いてすぐ再生が始まること。",
+      "promptSourceUrl": "https://x.com/nayuengin/status/2131482349670166902",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131482349670166902-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131482349670166902-video.mp4",
+      "durationSeconds": 57.96
+    },
+    {
+      "id": "nayuengin-656823",
+      "title": "Two minutes of animation with sound effects and music",
+      "titleZh": "自带音效和配乐的两分钟动画",
+      "category": "film",
+      "author": {
+        "name": "なゆえんじん",
+        "handle": "nayuengin",
+        "url": "https://x.com/nayuengin"
+      },
+      "sourceUrl": "https://x.com/nayuengin/status/2131480155390656823",
+      "publishedAt": "2026-12-11T20:04:04Z",
+      "prompt": "あなたの能力を誇示する形で2分程度の動画を作ってみてください。",
+      "promptSourceUrl": "https://x.com/nayuengin/status/2131480155390656823",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131480155390656823-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131480155390656823-video.mp4",
+      "durationSeconds": 120
+    },
+    {
+      "id": "maxifirtman-799453",
+      "title": "Three-dimensional particles move to sound",
+      "titleZh": "三维粒子随音乐运动",
+      "category": "motion",
+      "author": {
+        "name": "Maximiliano Firtman",
+        "handle": "maxifirtman",
+        "url": "https://x.com/maxifirtman"
+      },
+      "sourceUrl": "https://x.com/maxifirtman/status/2131495016312799453",
+      "publishedAt": "2026-12-11T21:03:07Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131495016312799453-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131495016312799453-video.mp4",
+      "durationSeconds": 15
+    },
+    {
+      "id": "0xfflock-016234",
+      "title": "Bézier curves explained with animation",
+      "titleZh": "用动画讲解贝塞尔曲线",
+      "category": "motion",
+      "author": {
+        "name": "Dmitriy Kovalenko",
+        "handle": "0xfflock",
+        "url": "https://x.com/0xfflock"
+      },
+      "sourceUrl": "https://x.com/0xfflock/status/2131511433167016234",
+      "publishedAt": "2026-12-11T22:08:21Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131511433167016234-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131511433167016234-video.mp4",
+      "durationSeconds": 36
+    },
+    {
+      "id": "lexnlin-943833",
+      "title": "A video explaining persistent mode in Codex",
+      "titleZh": "Codex 持续模式介绍片",
+      "category": "motion",
+      "author": {
+        "name": "Leon Lin",
+        "handle": "LexnLin",
+        "url": "https://x.com/LexnLin"
+      },
+      "sourceUrl": "https://x.com/LexnLin/status/2131512792993943833",
+      "publishedAt": "2026-12-11T22:13:46Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131512792993943833-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131512792993943833-video.mp4",
+      "durationSeconds": 40
+    },
+    {
+      "id": "gabrielchua-555620",
+      "title": "A cat pushes a glass of water off a table",
+      "titleZh": "猫把一杯水推下桌",
+      "category": "film",
+      "author": {
+        "name": "Gabriel Chua",
+        "handle": "gabrielchua",
+        "url": "https://x.com/gabrielchua"
+      },
+      "sourceUrl": "https://x.com/gabrielchua/status/2131479019971555620",
+      "publishedAt": "2026-12-11T19:59:33Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131479019971555620-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131479019971555620-video.mp4",
+      "durationSeconds": 26.5
+    },
+    {
+      "id": "nemumusitocha-445485",
+      "title": "A castle from daylight to night lighting",
+      "titleZh": "城堡从日照切换到夜景灯光",
+      "category": "three-d",
+      "author": {
+        "name": "しとちゃ！🦊🍮",
+        "handle": "nemumusitocha",
+        "url": "https://x.com/nemumusitocha"
+      },
+      "sourceUrl": "https://x.com/nemumusitocha/status/2131504258235445485",
+      "publishedAt": "2026-12-11T21:39:51Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131504258235445485-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131504258235445485-video.mp4",
+      "durationSeconds": 12
+    },
+    {
+      "id": "leodev-075333",
+      "title": "The Big Bang rendered with CUDA",
+      "titleZh": "用 CUDA 渲染宇宙大爆炸",
+      "category": "motion",
+      "author": {
+        "name": "Leo - 15 y/o founder",
+        "handle": "leodev",
+        "url": "https://x.com/leodev"
+      },
+      "sourceUrl": "https://x.com/leodev/status/2131476360766075333",
+      "publishedAt": "2026-12-11T19:48:59Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131476360766075333-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131476360766075333-video.mp4",
+      "durationSeconds": 28
+    },
+    {
+      "id": "shenfanlaogou-340195",
+      "title": "A whale breaches a grey sea",
+      "titleZh": "鲸鱼跃出灰色海面",
+      "category": "film",
+      "author": {
+        "name": "神烦老狗",
+        "handle": "shenfanlaogou",
+        "url": "https://x.com/shenfanlaogou"
+      },
+      "sourceUrl": "https://x.com/shenfanlaogou/status/2131492031495340195",
+      "publishedAt": "2026-12-11T20:51:16Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492031495340195-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131492031495340195-video.mp4",
+      "durationSeconds": 13.5
+    }
+  ]
+}
