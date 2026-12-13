@@ -7,7 +7,7 @@
   "description": "A curated collection of GPT-6.3 Astra video projects shared on X, including code-rendered shorts, Blender scenes, motion graphics and educational animations. Each entry credits the creator and links the original post.",
   "descriptionZh": "收录创作者在 X 上分享的 GPT-6.3 Astra 视频作品，包括代码渲染短片、Blender 场景、动效和知识动画。每条附原作者和原帖，已公开的提示词保留原文。",
   "model": "GPT-6.3 Astra",
-  "collectedOn": "2026-12-12",
+  "collectedOn": "2026-12-13",
   "publicationCutoffUtc": "2026-12-11T00:00:00Z",
   "maxDurationSeconds": 120,
   "topics": [
@@ -40,6 +40,11 @@
     "taglineZh": "把剧本带到 DramaSo，生成分镜、试听台词，再导出竖屏短剧。"
   },
   "news": [
+    {
+      "date": "2026-12-13",
+      "en": "Added 22 videos, bringing the collection to 68. Try the [C++ and Metal lakeside render with its full prompt](prompts/onofumi-ai-421082.md), watch [Sagrada Familia's 144-year timelapse](prompts/krishnerkar-347304.md), or open the [Butterfly Atlas](prompts/deryatr-921185.md).",
+      "zh": "新增 22 条视频，合集共 68 条。可看[带完整提示词的 C++ 与 Metal 湖畔渲染](prompts/onofumi-ai-421082.md)、[圣家堂 144 年建造延时片](prompts/krishnerkar-347304.md)，或打开[蝴蝶图鉴](prompts/deryatr-921185.md)。"
+    },
     {
       "date": "2026-12-12",
       "en": "Added [Guizang’s SVG explainer on bat echolocation](prompts/op7418-505865.md), bringing the collection to 46 videos. The [source index](MORE-EXAMPLES.md) now links to the 1984 ad remake and a playable spinning-top game.",
@@ -927,6 +932,409 @@
       "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131667425284505865-video.mp4",
       "durationSeconds": 46.03,
       "note": "The animation uses the time it takes an echo to return to explain how a bat estimates the distance to a moth. The creator says GPT-6.3 Astra drew the visuals in SVG."
+    },
+    {
+      "id": "norio-871262",
+      "title": "A Tokyo-style train station in three.js, built in under 40 minutes",
+      "titleZh": "40 分钟内用 three.js 搭出的日式车站",
+      "category": "three-d",
+      "author": {
+        "name": "norio",
+        "handle": "norio",
+        "url": "https://x.com/norio"
+      },
+      "sourceUrl": "https://x.com/norio/status/2131707015533871262",
+      "publishedAt": "2026-12-12T11:05:32Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131707015533871262-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131707015533871262-video.mp4",
+      "durationSeconds": 20.15
+    },
+    {
+      "id": "redkendl-466221",
+      "title": "A 30-second motion design piece built in 29 minutes 56 seconds",
+      "titleZh": "29 分 56 秒做出的 30 秒动态设计短片",
+      "category": "motion",
+      "author": {
+        "name": "red 📌",
+        "handle": "redkendl",
+        "url": "https://x.com/redkendl"
+      },
+      "sourceUrl": "https://x.com/redkendl/status/2131810927817466221",
+      "publishedAt": "2026-12-12T17:58:26Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131810927817466221-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131810927817466221-video.mp4",
+      "durationSeconds": 29.52
+    },
+    {
+      "id": "dimillian-866791",
+      "title": "A ruined hall trailer with global illumination and a custom engine",
+      "titleZh": "带全局光照和自制引擎的废弃大厅预告片",
+      "category": "three-d",
+      "author": {
+        "name": "Thomas Ricouard",
+        "handle": "Dimillian",
+        "url": "https://x.com/Dimillian"
+      },
+      "sourceUrl": "https://x.com/Dimillian/status/2131738648416866791",
+      "publishedAt": "2026-12-12T13:11:14Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131738648416866791-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131738648416866791-video.mp4",
+      "durationSeconds": 30
+    },
+    {
+      "id": "krishnerkar-347304",
+      "title": "Sagrada Familia: 144 years of construction in a 2-minute timelapse",
+      "titleZh": "圣家堂 144 年建造过程的 2 分钟延时片",
+      "category": "film",
+      "author": {
+        "name": "krish",
+        "handle": "krishnerkar",
+        "url": "https://x.com/krishnerkar"
+      },
+      "sourceUrl": "https://x.com/krishnerkar/status/2131877531280347304",
+      "publishedAt": "2026-12-12T22:23:06Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131877531280347304-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131877531280347304-video.mp4",
+      "durationSeconds": 120,
+      "note": "Duration is exactly 120 seconds. The creator says it ran about 20 hours and used historical archives and satellite imagery for the model."
+    },
+    {
+      "id": "simonxxoo-751977",
+      "title": "Van Gogh paintings turned into a flying game",
+      "titleZh": "把梵高画作改成飞行游戏",
+      "category": "three-d",
+      "author": {
+        "name": "Simon Lee",
+        "handle": "simonxxoo",
+        "url": "https://x.com/simonxxoo"
+      },
+      "sourceUrl": "https://x.com/simonxxoo/status/2131821471932751977",
+      "publishedAt": "2026-12-12T18:40:20Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131821471932751977-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131821471932751977-video.mp4",
+      "durationSeconds": 40
+    },
+    {
+      "id": "onofumi-ai-421082",
+      "title": "A 12-second lakeside dusk render in C++ and Metal, with the full prompt",
+      "titleZh": "C++ 与 Metal 渲染的 12 秒湖畔黄昏，附完整提示词",
+      "category": "three-d",
+      "author": {
+        "name": "おのふみ| 3D×動画生成×個人開発",
+        "handle": "onofumi_AI",
+        "url": "https://x.com/onofumi_AI"
+      },
+      "sourceUrl": "https://x.com/onofumi_AI/status/2131894163415421082",
+      "publishedAt": "2026-12-12T23:29:11Z",
+      "prompt": "あなたはC++、Metal、シェーダープログラミング、フォトリアルな3DCG制作に精通したグラフィックスエンジニアです。\n\n現在開いている空のフォルダに、C++ × Metalを使用した独自の3Dレンダリングシステムをゼロから構築し、実写と見分けがつかないレベルの映像を制作してください。\n\n【使用技術】\n・C++20\n・Objective-C++\n・Apple Metal\n・Metal Shading Language\n・Metal Performance Shaders\n・Python（環境音生成）\n・FFmpeg（動画書き出し）\n\nBlender、Three.js、Unreal Engine、Unityは使用せず、GPUを直接活用するネイティブなレンダリングシステムを構築してください。\n\n【制作内容】\n夕暮れの湖畔を舞台にした、映画のワンシーンのような映像。\n\n遠くに連なる山々、沈みかけた太陽、夕日を反射する湖面、浮かぶ船、対岸の街並み、木製の桟橋、街灯、自転車を配置してください。\n\n桟橋の上を2人の人物が自然に歩いている様子を遠景で描写してください。\n\n【映像品質】\n以下の技術を活用し、徹底的に実写に近づけてください。\n\n・物理ベースレンダリング\n・大気散乱と空気遠近法\n・ボリュームクラウド\n・物理法則を取り入れた水面シミュレーション\n・フレネル反射\n・リアルタイムの反射と屈折\n・自然な影と環境遮蔽\n・HDRライティング\n・被写界深度\n・モーションブラー\n・自然なブルーム\n・フィルムグレイン\n・映画的なカラーグレーディング\n・高品質なアンチエイリアシング\n\n人物には自然な歩行アニメーションを適用し、足の接地、重心移動、腕の振り、歩行周期の違いまで表現してください。\n\n必要に応じて利用許諾の確認できる外部3D素材やモーションデータを活用してください。\n\n【出力設定】\n・映像時間12秒\n・3840×1920\n・30fps\n・内部描画解像度7680×3840\n・1フレームにつき4回の時間方向サンプリング\n・MP4形式\n・H.264\n・AACステレオ音声\n\n波の音、風の音、鳥の鳴き声、歩行に同期した足音も生成してください。\n\n【処理の高速化】\n最初にPCのスペックと開発環境を確認してください。\n\nGPUの並列処理、キャッシュ、LOD、メモリ管理、オフスクリーンレンダリング、FFmpegへのパイプ出力などを活用し、画質を維持しながらレンダリング速度を最大限高速化してください。\n\nPCの性能に応じて内部描画設定を最適化してください。\n\n【制作手順】\n1. 開発環境と依存関係を確認する\n2. 必要なファイルとプログラムを作成する\n3. コンパイルして実行する\n4. テストレンダリングする\n5. 生成した画像を自分で視覚確認する\n6. CGらしく見える原因を分析する\n7. 修正とレンダリングを繰り返す\n8. 高解像度で最終レンダリングする\n9. 動画全体を確認して不自然な箇所を修正する\n10. 完成したMP4動画をデスクトップにも保存する\n\n【重要事項】\n一度プログラムが動いただけで完成と判断しないでください。\n\n映像のクオリティを最優先し、実写映像と比較しながら改善できる部分を徹底的に追求してください。\n\nソースコードを提示するだけで終了せず、実際にファイルを作成し、コンパイル、実行、レンダリング、品質確認、修正、動画の書き出しまで行ってください。\n\n完成後は制作時間、レンダリング時間、使用した技術、出力ファイルの保存場所を報告してください。\n\nまた、次回以降も自然言語の指示で自由にシーンを変更できるように、ソースコード、素材、ビルドスクリプト、レンダリングスクリプト、READMEを保存してください。\n\n技術的な判断はあなたに任せます。必要な確認を除き、自律的に制作を進めてください。",
+      "promptSourceUrl": "https://x.com/onofumi_AI/status/2131894163415421082",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131894163415421082-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131894163415421082-video.mp4",
+      "durationSeconds": 12,
+      "note": "Prompt copied verbatim from the post (Japanese). The creator reports about 9 minutes in total and a 4K 30fps 12-second render."
+    },
+    {
+      "id": "leo114119-277497",
+      "title": "A 60-second spring anime scene generated by pure Python code",
+      "titleZh": "纯 Python 代码生成的 60 秒春日动画",
+      "category": "film",
+      "author": {
+        "name": "LeoChenX",
+        "handle": "leo114119",
+        "url": "https://x.com/leo114119"
+      },
+      "sourceUrl": "https://x.com/leo114119/status/2131713172155277497",
+      "publishedAt": "2026-12-12T11:30:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131713172155277497-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131713172155277497-video.mp4",
+      "durationSeconds": 60
+    },
+    {
+      "id": "superalesha-616211",
+      "title": "A continuous zoom from an AI supercomputer to the quantum realm",
+      "titleZh": "从 AI 超算一路放大到量子尺度的连续变焦",
+      "category": "motion",
+      "author": {
+        "name": "Alexey Fateev",
+        "handle": "superalesha",
+        "url": "https://x.com/superalesha"
+      },
+      "sourceUrl": "https://x.com/superalesha/status/2131893782291616211",
+      "publishedAt": "2026-12-12T23:27:41Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131893782291616211-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131893782291616211-video.mp4",
+      "durationSeconds": 30
+    },
+    {
+      "id": "robbietilton-220768",
+      "title": "A bonsai in a glass case, modeled, lit and graded in Blender",
+      "titleZh": "Blender 里建模、打光并调色的玻璃柜盆景",
+      "category": "three-d",
+      "author": {
+        "name": "Robbie Tilton",
+        "handle": "robbietilton",
+        "url": "https://x.com/robbietilton"
+      },
+      "sourceUrl": "https://x.com/robbietilton/status/2131913320840220768",
+      "publishedAt": "2026-12-13T00:45:19Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131913320840220768-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131913320840220768-video.mp4",
+      "durationSeconds": 8
+    },
+    {
+      "id": "linlin454136-939077",
+      "title": "Peach Blossom Spring in 3D: three.js against Blender",
+      "titleZh": "三维版《桃花源记》：three.js 对比 Blender",
+      "category": "three-d",
+      "author": {
+        "name": "AI 产品普洱",
+        "handle": "linlin454136",
+        "url": "https://x.com/linlin454136"
+      },
+      "sourceUrl": "https://x.com/linlin454136/status/2131774073734939077",
+      "publishedAt": "2026-12-12T15:32:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131774073734939077-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131774073734939077-video.mp4",
+      "durationSeconds": 55
+    },
+    {
+      "id": "imjustnewatai-807980",
+      "title": "One brass sculpture that casts three different shadows",
+      "titleZh": "一件投出三种影子的黄铜雕塑",
+      "category": "three-d",
+      "author": {
+        "name": "imjustnewatai",
+        "handle": "imjustnewatai",
+        "url": "https://x.com/imjustnewatai"
+      },
+      "sourceUrl": "https://x.com/imjustnewatai/status/2131901796905807980",
+      "publishedAt": "2026-12-12T23:59:31Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131901796905807980-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131901796905807980-video.mp4",
+      "durationSeconds": 20,
+      "note": "The post says \"GPT-6.3\" without the Astra suffix; it was posted the day after the Astra release."
+    },
+    {
+      "id": "jojojoyce2021-759495",
+      "title": "Piano performance with falling notes and particles, all in code",
+      "titleZh": "代码实现的钢琴演奏、落音与粒子特效",
+      "category": "motion",
+      "author": {
+        "name": "jojo",
+        "handle": "jojojoyce2021",
+        "url": "https://x.com/jojojoyce2021"
+      },
+      "sourceUrl": "https://x.com/jojojoyce2021/status/2131751024616759495",
+      "publishedAt": "2026-12-12T14:00:24Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131751024616759495-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131751024616759495-video.mp4",
+      "durationSeconds": 10.43
+    },
+    {
+      "id": "manxlab-636137",
+      "title": "Same prompt, two models: a steampunk rack railway",
+      "titleZh": "同一提示词两个模型：蒸汽朋克齿轨铁路",
+      "category": "three-d",
+      "author": {
+        "name": "Chris",
+        "handle": "manxlab",
+        "url": "https://x.com/manxlab"
+      },
+      "sourceUrl": "https://x.com/manxlab/status/2131890984325636137",
+      "publishedAt": "2026-12-12T23:16:33Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131890984325636137-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131890984325636137-video.mp4",
+      "durationSeconds": 62.5,
+      "note": "Same prompt run on Claude Fable 5.2 and GPT-6.3 Astra, shown side by side by the creator."
+    },
+    {
+      "id": "deryatr-921185",
+      "title": "Butterfly Atlas: an interactive 3D guide to 25 species",
+      "titleZh": "蝴蝶图鉴：25 个物种的交互式三维指南",
+      "category": "three-d",
+      "author": {
+        "name": "Derya Unutmaz, MD",
+        "handle": "DeryaTR_",
+        "url": "https://x.com/DeryaTR_"
+      },
+      "sourceUrl": "https://x.com/DeryaTR_/status/2131924562853921185",
+      "publishedAt": "2026-12-13T01:29:59Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131924562853921185-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131924562853921185-video.mp4",
+      "durationSeconds": 120
+    },
+    {
+      "id": "pradeepxkapoor-409423",
+      "title": "A robot realises it is stuck in an AI-generated world",
+      "titleZh": "机器人发现自己困在 AI 生成的世界里",
+      "category": "film",
+      "author": {
+        "name": "Pradeep Kapoor",
+        "handle": "pradeepXkapoor",
+        "url": "https://x.com/pradeepXkapoor"
+      },
+      "sourceUrl": "https://x.com/pradeepXkapoor/status/2131883041786409423",
+      "publishedAt": "2026-12-12T22:45:00Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131883041786409423-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131883041786409423-video.mp4",
+      "durationSeconds": 45,
+      "note": "The creator reused a prompt he first ran on Opus 5.5; this clip is the Astra result. The prompt text is not in the post, so it is not reproduced."
+    },
+    {
+      "id": "kojikagames-633799",
+      "title": "A stylized FPS built from a single two-hour prompt",
+      "titleZh": "一条两小时提示词做出的风格化 FPS",
+      "category": "three-d",
+      "author": {
+        "name": "Kojika Games インディーゲームクリエイター",
+        "handle": "kojikagames",
+        "url": "https://x.com/kojikagames"
+      },
+      "sourceUrl": "https://x.com/kojikagames/status/2131899699074633799",
+      "publishedAt": "2026-12-12T23:51:11Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131899699074633799-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131899699074633799-video.mp4",
+      "durationSeconds": 58.05
+    },
+    {
+      "id": "frewis-416987",
+      "title": "A London bus simulator for iPad, built from scratch",
+      "titleZh": "从零做出的伦敦巴士模拟器 iPad 游戏",
+      "category": "three-d",
+      "author": {
+        "name": "Fredrik Wisløff",
+        "handle": "frewis",
+        "url": "https://x.com/frewis"
+      },
+      "sourceUrl": "https://x.com/frewis/status/2131866025616416987",
+      "publishedAt": "2026-12-12T21:37:23Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131866025616416987-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131866025616416987-video.mp4",
+      "durationSeconds": 15
+    },
+    {
+      "id": "cgnot996-796901",
+      "title": "A promo video for a desktop robot, made from one photo",
+      "titleZh": "用一张照片做成的桌面机器人宣传片",
+      "category": "motion",
+      "author": {
+        "name": "铁柱AGI",
+        "handle": "cgnot996",
+        "url": "https://x.com/cgnot996"
+      },
+      "sourceUrl": "https://x.com/cgnot996/status/2131920692832796901",
+      "publishedAt": "2026-12-13T01:14:36Z",
+      "prompt": "为它打造一个宣传片，不要吝啬你的才华，用最顶尖的的效果震惊我！",
+      "promptSourceUrl": "https://x.com/cgnot996/status/2131920692832796901",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131920692832796901-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131920692832796901-video.mp4",
+      "durationSeconds": 26,
+      "note": "A product promo for a desktop robot, generated from a single photo and the prompt shown. Credit the creator for the footage only."
+    },
+    {
+      "id": "juanjosc-265843",
+      "title": "CONTRAVÍA: a game on two steam trains in the sky",
+      "titleZh": "CONTRAVÍA：两列空中蒸汽火车上的游戏",
+      "category": "three-d",
+      "author": {
+        "name": "Juanjo Sanchez",
+        "handle": "JuanjoSC",
+        "url": "https://x.com/JuanjoSC"
+      },
+      "sourceUrl": "https://x.com/JuanjoSC/status/2131877234206265843",
+      "publishedAt": "2026-12-12T22:21:55Z",
+      "prompt": "Haz algo espectacular que no se parezca a lo que haces habitualmente",
+      "promptSourceUrl": "https://x.com/JuanjoSC/status/2131877234206265843",
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131877234206265843-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131877234206265843-video.mp4",
+      "durationSeconds": 36,
+      "note": "The prompt shown is the follow-up the creator sent in the same chat (Spanish, in guillemets); it asked for something unlike the usual output."
+    },
+    {
+      "id": "mizugame-22-888407",
+      "title": "Kowloon Walled City, 1987, rebuilt in Blender with music",
+      "titleZh": "用 Blender 重建 1987 年的九龙城寨，含配乐",
+      "category": "three-d",
+      "author": {
+        "name": "MizuGame｜無駄にガチなAI使い",
+        "handle": "mizugame_22",
+        "url": "https://x.com/mizugame_22"
+      },
+      "sourceUrl": "https://x.com/mizugame_22/status/2131902869825888407",
+      "publishedAt": "2026-12-13T00:03:47Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131902869825888407-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131902869825888407-video.mp4",
+      "durationSeconds": 50
+    },
+    {
+      "id": "kgsi-392553",
+      "title": "A 40-second drive through a forest from a custom renderer",
+      "titleZh": "自制渲染器做出的 40 秒森林驾驶",
+      "category": "three-d",
+      "author": {
+        "name": "こぎそ / Kogiso",
+        "handle": "kgsi",
+        "url": "https://x.com/kgsi"
+      },
+      "sourceUrl": "https://x.com/kgsi/status/2131904612844392553",
+      "publishedAt": "2026-12-13T00:10:43Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131904612844392553-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131904612844392553-video.mp4",
+      "durationSeconds": 40
+    },
+    {
+      "id": "troyjl-937124",
+      "title": "One jet engine photo into a 3D turbofan and a technical drawing",
+      "titleZh": "一张喷气发动机照片变成三维涡扇与工程图",
+      "category": "three-d",
+      "author": {
+        "name": "Troy L",
+        "handle": "troyjl_",
+        "url": "https://x.com/troyjl_"
+      },
+      "sourceUrl": "https://x.com/troyjl_/status/2131898197257937124",
+      "publishedAt": "2026-12-12T23:45:13Z",
+      "prompt": null,
+      "promptSourceUrl": null,
+      "posterUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131898197257937124-preview.webp",
+      "mediaUrl": "https://bibigpt-apps.chatvid.ai/awesome/gpt-6-3-astra/2131898197257937124-video.mp4",
+      "durationSeconds": 42.75
     }
   ]
 }
